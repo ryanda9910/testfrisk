@@ -1,0 +1,7 @@
+{
+  "repo": "https://github.com/ryanda9910/testfrisk",
+  "card": "https://raw.githubusercontent.com/ryanda9910/testfrisk/main/assets/social-card.png",
+  "alt": "Terminal showing testfrisk on a diff: it flags a new throw on amount<0 as HIGH with no test reaching it and writes the test, leaves a pure rename alone, and notes that a 90% suite says nothing about the if you just added.",
+  "threads": "Coverage 90% itu bohong rata-rata. Repo bisa 90% sementara persis if yang kamu tulis 10 menit lalu ada di 10% yang nggak ke-test. Suite tetap hijau karena path LAMA yang ketutup, bukan cabang baru kamu.\n\ntestfrisk: skill Claude Code yang baca cabang baru di diff kamu (if/case/catch/throw) dan cek tiap satunya ada test yang benar-benar MASUK ke situ, sebelum bilang \"done\". Nulis test yang hilang kalau perilakunya jelas, biarkan rename murni.\n\nhttps://github.com/ryanda9910/testfrisk",
+  "bluesky": "Coverage % is an average that lies: a repo at 90% can have the exact if you just wrote in the untested 10%. testfrisk reads the branches your diff added and checks each has a test driving execution into it, before done. Writes the missing test; leaves pure renames alone."
+}

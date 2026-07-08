@@ -29,7 +29,7 @@ async function main() {
   await line();
 
   // 3) the report (keep faithful to CASES.md)
-  await line(`${C.b}testfrisk${C.reset} ${C.dim}— <summary>${C.reset}`, 250);
+  await line(`${C.b}testfrisk${C.reset} ${C.dim}— 1 new path in the diff${C.reset}`, 250);
   await line(`  ${C.red}✗ HIGH${C.reset}  refund.ts:2  new throw on amount<0, no test reaches it ${C.green}→ wrote the test${C.reset}  ${C.green}[fixed]${C.reset}`, 320);
   await line(`  ${C.green}✓${C.reset} user.ts:3   getUser renamed, no behavior change — fine`, 320);
   await line(`  ${C.dim}(per-branch: a 90% suite says nothing about the if you just added)${C.reset}`, 250);
