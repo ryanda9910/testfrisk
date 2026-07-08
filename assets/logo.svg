@@ -1,0 +1,10 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="testfrisk">
+  <rect width="128" height="128" rx="28" fill="#0D0F12"/>
+  <rect x="0.5" y="0.5" width="127" height="127" rx="27.5" stroke="#34D399" stroke-opacity="0.18"/>
+  <!-- a branch/fork: one trunk splitting into two paths -->
+  <path d="M44 92 V64 L30 50 M44 64 L60 48" stroke="#34D399" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- tested path: green check node -->
+  <circle cx="28" cy="48" r="6" fill="#34D399"/>
+  <!-- untested path: red x node -->
+  <path d="M60 44 l8 8 M68 44 l-8 8" stroke="#FF5470" stroke-width="6" stroke-linecap="round"/>
+</svg>
